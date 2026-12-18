@@ -1,0 +1,1896 @@
+{
+    "fields": [
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SYS_IDLE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 0
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "WAIT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 1
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TIRED",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 2
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_TIRED_TURN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 3
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SEARCH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 4
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SEARCH_COMBAT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 5
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CAUTION_GROWL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 6
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CAUTION_NAIL_SHARP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 7
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SMELL_SEARCH_MIN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 8
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SMELL_SEARCH_MAX",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 9
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ROAR_DISCOVER_NEW",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 10
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ROAR_DISCOVER",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 11
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ROAR_ANGRY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 12
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ROAR_SHORT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 13
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ROAR_PETIT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 14
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ROAR_SUPER_BURST",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 15
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ROAR_SUPER_BURST_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 16
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "REFRESH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 17
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "RELAX",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 18
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_RELAX_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 19
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SLEEP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 20
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_SLEEP_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 21
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_SLEEP_CANCEL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 22
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DRINK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 23
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DRINK_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 24
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "MARKING",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 25
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "MARKING_DIG",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 26
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "MARKING_DUNG",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 27
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SUNBATHING",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 28
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_SUNBATHING_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 29
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_SUNBATHING_CANCEL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 30
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "WALK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 31
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TURN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 32
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TURN_AROUND_LEFT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 33
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TURN_AROUND_RIGHT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 34
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DASH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 35
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DASH_STRICT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 36
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ADAPTIVE_MOVE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 37
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ADAPTIVE_MOVE_TOP_SPEED",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 38
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "STORY_ADAPTIVE_MOVE_DASH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 39
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ADAPTIVE_MOVE_WALK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 40
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "WALK_DYING",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 41
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DASH_DYING",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 42
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DASH_DYING",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 43
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DASH_TO_CLIMB",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 44
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "QUICK_TURN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 45
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DRIFT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 46
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "WALK_SEARCH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 47
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SIDLE_WALK_LEFT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 48
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SIDLE_WALK_RIGHT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 49
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SIDE_STEP_LEFT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 50
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SIDE_STEP_RIGHT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 51
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DASH_STOP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 52
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CLIMB_WALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 53
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CLIMB_OVER",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 54
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CLIMB_WALL_PREDICTION_PATH_START",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 55
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CLIMB_WALL_PREDICTION_PATH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 56
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "STEP_JUMP_UP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 57
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "STEP_JUMP_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 58
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_DETOUR",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 59
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_POUNCE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 60
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PREDATION_POUNCE_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 61
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PREDATION_POUNCE_SUCCESS",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 62
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PREDATION_POUNCE_FAILED",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 63
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_FINISHING_BLOW",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 64
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_HOLD_WALK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 65
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_HOLD_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 66
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_EAT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 67
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_EAT_FROM_HOLD",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 68
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PREDATION_EAT_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 69
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PREDATION_EAT_TRAP_MEAT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 70
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PREDATION_EAT_TRAP_MEAT_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 71
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ANAHORI_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 72
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ANAHORI_ATTACK_DIG",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 73
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ANAHORI_ATTACK_BURST",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 74
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ANAHORI_ATTACK_BURST_DIG",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 75
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ANAHORI_ATTACK_BURST_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 76
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SCRACH_DASH_RIGHT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 77
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SCRACH_DASH_LEFT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 78
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SCRACH_SIDE_RIGHT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 79
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SCRACH_SIDE_LEFT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 80
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SCRACH_FRONT_RIGHT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 81
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SCRACH_FRONT_LEFT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 82
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SIDE_SWEEP_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 83
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PUNCH_STRONG_RIGHT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 84
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PUNCH_STRONG_LEFT_HAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 85
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PUNCH_STRONG_RIGHT_HAND_DOUBLE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 86
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PUNCH_STRONG_RIGHT_HAND_DOUBLE_SECOND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 87
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PUNCH_STRONG_LEFT_HAND_DOUBLE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 88
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PUNCH_STRONG_LEFT_HAND_DOUBLE_SECOND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 89
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PUNCH_STRONG_RIGHT_HAND_TRIPLE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 90
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PUNCH_STRONG_RIGHT_HAND_TRIPLE_SECOND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 91
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PUNCH_STRONG_RIGHT_HAND_TRIPLE_THIRD",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 92
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "PUNCH_STRONG_LEFT_HAND_TRIPLE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 93
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PUNCH_STRONG_LEFT_HAND_TRIPLE_SECOND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 94
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_PUNCH_STRONG_LEFT_HAND_TRIPLE_THIRD",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 95
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "BITE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 96
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SIDE_UPPER",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 97
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TACKLE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 98
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TACKLE_TIRED",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 99
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DOUBLE_BITE_LEFT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 100
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DOUBLE_BITE_LEFT_SECOND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 101
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DOUBLE_BITE_LEFT_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 102
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DOUBLE_BITE_RIGHT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 103
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DOUBLE_BITE_RIGHT_SECOND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 104
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DOUBLE_BITE_RIGHT_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 105
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DEADLY_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 106
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "FINISHING_BLOW_READY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 107
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "FINISHING_BLOW_START",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 108
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "FINISHING_BLOW",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 109
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "COUNTER_BITE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 110
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "COUNTER_BITE_SIDE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 111
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_COUNTER_BITE_SIDE_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 112
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DEATH_BLOW_UPPER",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 113
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DEATH_BLOW_UPPER_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 114
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DEATH_PRESS",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 115
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "SPIN_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 116
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_SPIN_ATTACK_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 117
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "JUMPING_DRIFT_ATTACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 118
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "ZAKO_THROW",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 119
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ZAKO_THROW_LEFT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 120
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ZAKO_THROW_RIGHT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 121
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ZAKO_THROW_LEFT_HARD_LEGENDARY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 122
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ZAKO_THROW_RIGHT_HARD_LEGENDARY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 123
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_ZAKO_THROW_FAILURE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 124
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_JUMPING_DRIFT_ATTACK_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 125
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_WALL_VARIETY_2",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 126
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_WALL_CONTACT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 127
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_WALL_BREAKED",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 128
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_BREAK_1",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 129
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_BREAK_2",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 130
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_RUMMAGE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 131
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GIMMICK_ROCKFALL_GESTURE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 132
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "WALL_SCRATCH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 133
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CUT_SCENE_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 134
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "RIDE_RAMPAGE_HEAD",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 135
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "RIDE_RAMPAGE_BODY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 136
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "RIDE_RAMPAGE_TAIL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 137
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "RIDE_BUMP_HEAD",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 138
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "RIDE_FINISH_WAIT_SCAR",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 139
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PARALYSE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 140
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_STUN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 141
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_SLEEP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 142
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_SLEEP_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 143
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_SLEEP_CANCEL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 144
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_SCAR_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 145
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PARRY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 146
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PARRY_FLY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 147
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_BLOCK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 148
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_BLOCK_RETURN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 149
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_BLOCK_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 150
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_SAND_DIG",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 151
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_FALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 152
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_TRAP_FALL_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 153
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_PARALYSE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 154
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_TRAP_PARALYSE_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 155
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_PARALYSE_ANIMAL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 156
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_PARALYSE_OTOMO",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 157
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_IVY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 158
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_TRAP_IVY_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 159
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_BOUND_N_P_C",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 160
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_FALL_SLEEP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 161
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_FALL_STUN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 162
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_TRAP_FALL_PARALYSE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 163
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_QUICKSAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 164
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_QUICKSAND_NO_SINK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 165
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_QUICKSAND_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 166
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_HIGH_GROUND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 167
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_HIGH_GROUND_FALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 168
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_HIGH_GROUND_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 169
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FIELD_PITFALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 170
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_FIELD_PITFALL_LOOP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 171
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_FIELD_PITFALL_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 172
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FIELD_PITFALL_PARALYSE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 173
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FIELD_PITFALL_SLEEP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 174
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FIELD_PITFALL_STUN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 175
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_RIDE_START",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 176
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_RIDE_FINISH_SCAR",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 177
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_RIDE_FINISH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 178
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_CRITICAL_HIT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 179
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PRE_POINT_HIT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 180
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PRE_POINT_HIT_STAND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 181
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PRE_POINT_HIT_FLY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 182
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_PRE_POINT_HIT_FLY",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 183
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_SOUND",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 184
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_STEALTH",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 185
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_PETIT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 186
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_MIN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 187
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_MAX",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 188
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FLASH_MIN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 189
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FLASH_MAX",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 190
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FRIEND_HIT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 191
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FRIEND_HIT_MOVE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 192
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 193
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_STEPPED",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 194
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_ROCK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 195
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_ROCK_HANG",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 196
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_ROCK_FALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 197
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_WATER_FLOW",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 198
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_WATER_FLOW_END",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 199
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DAMAGE_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 200
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_BLOW_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 201
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_DIE_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 202
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_PARALYSE_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 203
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_SLEEP_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 204
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_STUN_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 205
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_FIELD_PITFALL_FALL_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 206
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_DAMAGE_TRAP_PARALYSE_ANIMAL_FALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 207
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CAPTURE_TRAP_PARALYSE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 208
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "CAPTURE_TRAP_FALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 209
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DIE",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 210
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DIE_DOWN",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 211
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DIE_TRAP_FALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 212
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "DIE_FIELD_PITFALL",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 213
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GRAPPLE_VS_LEVIATHAN_EX",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 214
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_2_FRONT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 215
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_2_BACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 216
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_3",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 217
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_4",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 218
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_5",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 219
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_6",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 220
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_7",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 221
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_8",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 222
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_9",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 223
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_LEVIATHAN_EX_PHASE_10",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 224
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "GRAPPLE_VS_SPIDER",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 225
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE2_FRONT",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 226
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE2_BACK",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 227
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE3",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 228
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE4",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 229
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE5",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 230
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE6",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 231
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE7",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 232
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE8",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 233
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_PHASE9",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 234
+        },
+        {
+            "declared_in": "app.Em0150_00Action.ID",
+            "name": "TO_GRAPPLE_VS_SPIDER_END_PARALISE_LOOP",
+            "offset": "0x10",
+            "static": true,
+            "type": "System.Int32",
+            "value": 235
+        }
+    ],
+    "instance_values": false,
+    "methods": null,
+    "parents": null,
+    "type": "app.Em0150_00Action.ID"
+}

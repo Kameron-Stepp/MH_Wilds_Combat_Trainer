@@ -1,0 +1,594 @@
+[
+    {
+        "em": 19,
+        "end_frame": 223.0,
+        "idx": 32,
+        "last_frame": 50.222862243652344,
+        "name": "WALK",
+        "secs": 6.057000000000016
+    },
+    {
+        "em": 19,
+        "end_frame": 470.0,
+        "idx": 3,
+        "last_frame": 353.32098388671875,
+        "name": "SEARCH",
+        "secs": 5.88900000000001
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.34745025634766,
+        "name": "BACK_MIN",
+        "secs": 1.1359999999999673
+    },
+    {
+        "em": 19,
+        "end_frame": 129.0,
+        "idx": 9,
+        "last_frame": 128.9337158203125,
+        "name": "ROAR_DISCOVER",
+        "secs": 4.5330000000000155
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.74651336669922,
+        "name": "BACK_MIN",
+        "secs": 1.1449999999999818
+    },
+    {
+        "em": 19,
+        "end_frame": 170.0,
+        "idx": 42,
+        "last_frame": 169.08143615722656,
+        "name": "SIDE_WALK",
+        "secs": 3.480000000000018
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 119.63333892822266,
+        "name": "SWING_UP_PUNCH",
+        "secs": 4.411000000000001
+    },
+    {
+        "em": 19,
+        "end_frame": 42.0,
+        "idx": 49,
+        "last_frame": 41.84882736206055,
+        "name": "TONGUE_ATTACK",
+        "secs": 3.218999999999994
+    },
+    {
+        "em": 19,
+        "end_frame": 62.0,
+        "idx": 38,
+        "last_frame": 61.91748046875,
+        "name": "QUICK_TURN",
+        "secs": 1.0330000000000155
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 119.76673126220703,
+        "name": "SWING_UP_PUNCH",
+        "secs": 4.408999999999992
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 7,
+        "last_frame": 124.82576751708984,
+        "name": "ROAR_PETIT",
+        "secs": 2.079999999999984
+    },
+    {
+        "em": 19,
+        "end_frame": 42.0,
+        "idx": 49,
+        "last_frame": 41.23318099975586,
+        "name": "TONGUE_ATTACK",
+        "secs": 3.141999999999996
+    },
+    {
+        "em": 19,
+        "end_frame": 62.0,
+        "idx": 38,
+        "last_frame": 62.0,
+        "name": "QUICK_TURN",
+        "secs": 1.0330000000000155
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 119.68727111816406,
+        "name": "SWING_UP_PUNCH",
+        "secs": 4.399000000000001
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 7,
+        "last_frame": 124.58405303955078,
+        "name": "ROAR_PETIT",
+        "secs": 2.0780000000000314
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.84346008300781,
+        "name": "BACK_MIN",
+        "secs": 2.2939999999999827
+    },
+    {
+        "em": 19,
+        "end_frame": 170.0,
+        "idx": 42,
+        "last_frame": 169.38929748535156,
+        "name": "SIDE_WALK",
+        "secs": 3.4909999999999854
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 119.3725357055664,
+        "name": "SWING_UP_PUNCH",
+        "secs": 4.391999999999996
+    },
+    {
+        "em": 19,
+        "end_frame": 20.0,
+        "idx": 66,
+        "last_frame": 19.464019775390625,
+        "name": "SWING_UP_PUNCH_RIGHT_QUICK_END",
+        "secs": 2.7549999999999955
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 61,
+        "last_frame": 119.70771789550781,
+        "name": "SWING_UP_PUNCH_LEFT_SECOND",
+        "secs": 4.300999999999988
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.60556030273438,
+        "name": "BACK_MIN",
+        "secs": 1.1440000000000055
+    },
+    {
+        "em": 19,
+        "end_frame": 339.0,
+        "idx": 69,
+        "last_frame": 262.01165771484375,
+        "name": "JUMP_ATTACK_NOGAP",
+        "secs": 6.8980000000000246
+    },
+    {
+        "em": 19,
+        "end_frame": 114.0,
+        "idx": 118,
+        "last_frame": 3.2029924392700195,
+        "name": "DAMAGE_MIN",
+        "secs": 0.05299999999999727
+    },
+    {
+        "em": 19,
+        "end_frame": 226.0,
+        "idx": 119,
+        "last_frame": 225.2906036376953,
+        "name": "DAMAGE_MAX",
+        "secs": 3.7549999999999955
+    },
+    {
+        "em": 19,
+        "end_frame": 285.0,
+        "idx": 54,
+        "last_frame": 284.15557861328125,
+        "name": "DOUBLE_ARM_ENCHANT",
+        "secs": 4.307000000000016
+    },
+    {
+        "em": 19,
+        "end_frame": 47.0,
+        "idx": 41,
+        "last_frame": 46.62218475341797,
+        "name": "SIDE_STEP",
+        "secs": 0.7760000000000105
+    },
+    {
+        "em": 19,
+        "end_frame": 49.0,
+        "idx": 48,
+        "last_frame": 48.3923454284668,
+        "name": "BITE",
+        "secs": 2.0259999999999536
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 56,
+        "last_frame": 119.88958740234375,
+        "name": "SWING_UP_PUNCH_ANGER",
+        "secs": 4.41700000000003
+    },
+    {
+        "em": 19,
+        "end_frame": 149.6717987060547,
+        "idx": 52,
+        "last_frame": 149.23379516601563,
+        "name": "TONGUE_ATTACK_TWICE",
+        "secs": 2.2620000000000005
+    },
+    {
+        "em": 19,
+        "end_frame": 130.3500213623047,
+        "idx": 53,
+        "last_frame": 130.12026977539063,
+        "name": "TO_TONGUE_ATTACK_TWICE_END",
+        "secs": 1.97199999999998
+    },
+    {
+        "em": 19,
+        "end_frame": 47.0,
+        "idx": 41,
+        "last_frame": 46.85897445678711,
+        "name": "SIDE_STEP",
+        "secs": 0.7800000000000296
+    },
+    {
+        "em": 19,
+        "end_frame": 49.0,
+        "idx": 48,
+        "last_frame": 49.0,
+        "name": "BITE",
+        "secs": 2.0469999999999686
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 56,
+        "last_frame": 119.52281951904297,
+        "name": "SWING_UP_PUNCH_ANGER",
+        "secs": 4.3940000000000055
+    },
+    {
+        "em": 19,
+        "end_frame": 152.62246704101563,
+        "idx": 52,
+        "last_frame": 152.619873046875,
+        "name": "TONGUE_ATTACK_TWICE",
+        "secs": 2.312000000000012
+    },
+    {
+        "em": 19,
+        "end_frame": 130.9571075439453,
+        "idx": 53,
+        "last_frame": 130.1721649169922,
+        "name": "TO_TONGUE_ATTACK_TWICE_END",
+        "secs": 1.9730000000000132
+    },
+    {
+        "em": 19,
+        "end_frame": 47.0,
+        "idx": 41,
+        "last_frame": 46.451114654541016,
+        "name": "SIDE_STEP",
+        "secs": 0.7729999999999677
+    },
+    {
+        "em": 19,
+        "end_frame": 20.0,
+        "idx": 64,
+        "last_frame": 19.88923454284668,
+        "name": "SWING_UP_PUNCH_QUICK_END_ANGER",
+        "secs": 2.76400000000001
+    },
+    {
+        "em": 19,
+        "end_frame": 85.0,
+        "idx": 75,
+        "last_frame": 84.22553253173828,
+        "name": "DEATH_BLOW_DOUBLE_ARM_ATTACK_WEAK_POINT",
+        "secs": 2.1329999999999814
+    },
+    {
+        "em": 19,
+        "end_frame": 355.0,
+        "idx": 76,
+        "last_frame": 325.2598571777344,
+        "name": "TO_DEATH_BLOW_DOUBLE_ARM_ATTACK_WEAK_POINT_END",
+        "secs": 4.927999999999997
+    },
+    {
+        "em": 19,
+        "end_frame": 215.0,
+        "idx": 119,
+        "last_frame": 107.95449829101563,
+        "name": "DAMAGE_MAX",
+        "secs": 1.7980000000000018
+    },
+    {
+        "em": 19,
+        "end_frame": 168.0,
+        "idx": 126,
+        "last_frame": 167.9032440185547,
+        "name": "DAMAGE_DOWN",
+        "secs": 6.717000000000041
+    },
+    {
+        "em": 19,
+        "end_frame": 149.68862915039063,
+        "idx": 52,
+        "last_frame": 149.61109924316406,
+        "name": "TONGUE_ATTACK_TWICE",
+        "secs": 2.266999999999996
+    },
+    {
+        "em": 19,
+        "end_frame": 131.27381896972656,
+        "idx": 53,
+        "last_frame": 130.61793518066406,
+        "name": "TO_TONGUE_ATTACK_TWICE_END",
+        "secs": 1.9799999999999613
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.41735076904297,
+        "name": "BACK_MIN",
+        "secs": 1.038000000000011
+    },
+    {
+        "em": 19,
+        "end_frame": 53.0,
+        "idx": 69,
+        "last_frame": 49.02547836303711,
+        "name": "JUMP_ATTACK_NOGAP",
+        "secs": 2.473000000000013
+    },
+    {
+        "em": 19,
+        "end_frame": 154.0,
+        "idx": 137,
+        "last_frame": 52.90955352783203,
+        "name": "DAMAGE_FALL_DOWN",
+        "secs": 0.8779999999999859
+    },
+    {
+        "em": 19,
+        "end_frame": 168.0,
+        "idx": 138,
+        "last_frame": 167.48953247070313,
+        "name": "TO_DAMAGE_BLOW_FALL_DOWN",
+        "secs": 7.270000000000039
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.50691223144531,
+        "name": "BACK_MIN",
+        "secs": 1.037999999999954
+    },
+    {
+        "em": 19,
+        "end_frame": 339.0,
+        "idx": 69,
+        "last_frame": 57.89345932006836,
+        "name": "JUMP_ATTACK_NOGAP",
+        "secs": 3.5030000000000427
+    },
+    {
+        "em": 19,
+        "end_frame": 118.0,
+        "idx": 118,
+        "last_frame": 117.90143585205078,
+        "name": "DAMAGE_MIN",
+        "secs": 1.9660000000000082
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 56,
+        "last_frame": 119.37923431396484,
+        "name": "SWING_UP_PUNCH_ANGER",
+        "secs": 4.422999999999945
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 8,
+        "last_frame": 124.16759490966797,
+        "name": "BARK_PETIT",
+        "secs": 1.8840000000000146
+    },
+    {
+        "em": 19,
+        "end_frame": 42.0,
+        "idx": 49,
+        "last_frame": 41.166229248046875,
+        "name": "TONGUE_ATTACK",
+        "secs": 3.004000000000019
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 119.79357147216797,
+        "name": "SWING_UP_PUNCH",
+        "secs": 4.4669999999999845
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 7,
+        "last_frame": 124.58914184570313,
+        "name": "ROAR_PETIT",
+        "secs": 2.0749999999999886
+    },
+    {
+        "em": 19,
+        "end_frame": 93.0,
+        "idx": 33,
+        "last_frame": 90.43148040771484,
+        "name": "DASH",
+        "secs": 1.9630000000000223
+    },
+    {
+        "em": 19,
+        "end_frame": 49.0,
+        "idx": 48,
+        "last_frame": 48.730995178222656,
+        "name": "BITE",
+        "secs": 2.238999999999976
+    },
+    {
+        "em": 19,
+        "end_frame": 62.0,
+        "idx": 38,
+        "last_frame": 61.590396881103516,
+        "name": "QUICK_TURN",
+        "secs": 1.0260000000000105
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 15.313321113586426,
+        "name": "SWING_UP_PUNCH",
+        "secs": 2.66700000000003
+    },
+    {
+        "em": 19,
+        "end_frame": 245.0,
+        "idx": 119,
+        "last_frame": 206.9595184326172,
+        "name": "DAMAGE_MAX",
+        "secs": 3.4470000000000027
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 118,
+        "last_frame": 124.39344024658203,
+        "name": "DAMAGE_MIN",
+        "secs": 2.072999999999979
+    },
+    {
+        "em": 19,
+        "end_frame": 42.0,
+        "idx": 49,
+        "last_frame": 41.98541259765625,
+        "name": "TONGUE_ATTACK",
+        "secs": 3.11099999999999
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 55,
+        "last_frame": 119.28005981445313,
+        "name": "SWING_UP_PUNCH",
+        "secs": 4.40300000000002
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 7,
+        "last_frame": 124.3900146484375,
+        "name": "ROAR_PETIT",
+        "secs": 2.0740000000000123
+    },
+    {
+        "em": 19,
+        "end_frame": 20.0,
+        "idx": 66,
+        "last_frame": 19.34986686706543,
+        "name": "SWING_UP_PUNCH_RIGHT_QUICK_END",
+        "secs": 2.741999999999962
+    },
+    {
+        "em": 19,
+        "end_frame": 120.0,
+        "idx": 61,
+        "last_frame": 115.01101684570313,
+        "name": "SWING_UP_PUNCH_LEFT_SECOND",
+        "secs": 4.228000000000009
+    },
+    {
+        "em": 19,
+        "end_frame": 286.0,
+        "idx": 121,
+        "last_frame": 180.1323699951172,
+        "name": "DAMAGE_PRE_POINT_HIT",
+        "secs": 3.002999999999986
+    },
+    {
+        "em": 19,
+        "end_frame": 226.0,
+        "idx": 119,
+        "last_frame": 225.66580200195313,
+        "name": "DAMAGE_MAX",
+        "secs": 3.7590000000000146
+    },
+    {
+        "em": 19,
+        "end_frame": 285.0,
+        "idx": 54,
+        "last_frame": 201.56884765625,
+        "name": "DOUBLE_ARM_ENCHANT",
+        "secs": 3.0570000000000164
+    },
+    {
+        "em": 19,
+        "end_frame": 125.0,
+        "idx": 118,
+        "last_frame": 124.58687591552734,
+        "name": "DAMAGE_MIN",
+        "secs": 2.2369999999999663
+    },
+    {
+        "em": 19,
+        "end_frame": 20.0,
+        "idx": 64,
+        "last_frame": 19.382070541381836,
+        "name": "SWING_UP_PUNCH_QUICK_END_ANGER",
+        "secs": 2.789000000000044
+    },
+    {
+        "em": 19,
+        "end_frame": 69.0,
+        "idx": 40,
+        "last_frame": 68.3939208984375,
+        "name": "BACK_MIN",
+        "secs": 1.0369999999999777
+    },
+    {
+        "em": 19,
+        "end_frame": 339.0,
+        "idx": 69,
+        "last_frame": 338.39849853515625,
+        "name": "JUMP_ATTACK_NOGAP",
+        "secs": 8.185999999999979
+    },
+    {
+        "em": 19,
+        "end_frame": 100.00382995605469,
+        "idx": 64,
+        "last_frame": 81.97904205322266,
+        "name": "SWING_UP_PUNCH_QUICK_END_ANGER",
+        "secs": 1.441000000000031
+    }
+]
